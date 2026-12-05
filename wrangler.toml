@@ -1,0 +1,12 @@
+name = "news-sites"
+main = "worker/worker.js"
+compatibility_date = "2026-12-05"
+
+# News data lives in KV; the Worker only reads it.
+[[kv_namespaces]]
+binding = "NEWS_KV"
+id = "c4aa85bbe9dd4761ab0fd6b595cf26e0"
+
+# Custom domain news.19890302.xyz is attached to this Worker in the
+# Cloudflare dashboard (Workers & Pages > news-sites > Settings > Domains).
+# Deploying a new script version keeps the domain binding.
